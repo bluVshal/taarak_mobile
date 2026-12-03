@@ -39,3 +39,12 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Every env file except the template.
+.env
+.env.*
+!.env.example
+
+# The private Firebase key. google-services.json is public and stays in.
+*firebase-adminsdk*.json
+*service-account*.json

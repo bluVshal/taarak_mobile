@@ -1,25 +1,61 @@
 {
   "expo": {
-    "name": "taarak-mobile",
+    "name": "Taarak Rewards",
     "slug": "taarak-mobile",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.bluvshal.taarakrewards"
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#5b0f24",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.bluvshal.taarakrewards",
+      "googleServicesFile": "./google-services.json",
+      "versionCode": 1
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      "expo-secure-store",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/android-icon-monochrome.png",
+          "color": "#5b0f24",
+          "defaultChannel": "default"
+        }
+      ],
+      "expo-font"
+    ],
+    "scheme": "taarakrewards",
+    "description": "Loyalty card for a fictional shop. Portfolio demo.",
+    "experiments": {
+      "typedRoutes": true
+    },
+    "owner": "bluvshal",
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "70ac1ef0-a432-4549-a11d-294a0110c63b"
+      }
     }
   }
 }
