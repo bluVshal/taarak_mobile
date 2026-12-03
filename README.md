@@ -19,6 +19,15 @@ You don't need a phone or a camera.
 5. Enter `15000` and confirm.
 6. Go back to the app. Your points go up.
 
+## Get the Android app
+
+**[Download the Android app](https://github.com/bluVshal/taarak_mobile/releases/download/v1.0.0/taarak-rewards-1.0.0.apk)** (103 MB)
+
+1. Open the link on an Android phone.
+2. Open the downloaded file and tap **Install**.
+
+Android may show a warning because the app is not from the Play Store.
+
 ## The three parts
 
 | Part | What it does |
