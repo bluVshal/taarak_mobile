@@ -28,6 +28,8 @@ You don't need a phone or a camera.
 
 Android may show a warning because the app is not from the Play Store.
 
+**[Read how the whole project works](https://github.com/bluVshal/taarak_back/blob/main/docs/HOW-IT-WORKS.md)**
+
 ## The three parts
 
 | Part | What it does |
