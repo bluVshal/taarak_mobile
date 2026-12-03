@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { ActivityIndicator, StyleSheet, Text, useWindowDimensions, View } from 'react-native'
 import { Code } from '@/components/Code'
 import { Body, C, Heading, Muted, Panel, Screen } from '@/components/ui'
+import { CopyButton, TryTheTill } from '@/components/WebHelp'
 import { points } from '@/lib/format'
 import { onPush } from '@/lib/push'
 import type { Card, Profile } from '@/lib/types'
@@ -50,6 +51,7 @@ export default function CardScreen() {
         <Body style={{ letterSpacing: 2, fontWeight: '600' }}>{p.card.display}</Body>
       </Panel>
       <QrPanel />
+      <TryTheTill cardNumber={p.card.number} />
     </Screen>
   )
 }
@@ -88,6 +90,7 @@ function QrPanel() {
         <>
           <Code kind="qr" value={seen.value} width={190} height={190} label="Your QR code for using points" />
           <Muted>New code in {Math.min(left, QR_SECONDS)} s</Muted>
+          <CopyButton label="Copy QR code for the till" value={seen.value} />
         </>
       ) : error ? (
         <Body style={{ color: C.error, textAlign: 'center' }}>Connect to the internet to use points.</Body>

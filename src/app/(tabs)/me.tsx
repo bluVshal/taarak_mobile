@@ -87,7 +87,7 @@ export default function Me() {
               )
             })}
             {push === 'off' && <Button label="Allow notifications on this phone" onPress={turnOn} />}
-            {push === 'unavailable' && <Muted>This version can’t receive phone notifications. Messages still arrive below.</Muted>}
+            {push === 'unavailable' && <Muted>Phone notifications need the Android app. Messages still arrive below.</Muted>}
             <Button quiet label="Send me a test notification" onPress={test} />
             {note && <Muted style={{ color: C.green }}>{note}</Muted>}
           </Panel>
